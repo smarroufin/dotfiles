@@ -112,6 +112,25 @@ function nx
 end
 alias ni="n install"
 alias nr="n run"
+# claude
+function claude --wraps claude --description 'Claude Code, account selected by directory'
+  set -l cwd (pwd -P)
+  if string match -q -- "$HOME/Code/aroma-zone" $cwd
+    or string match -q -- "$HOME/Code/aroma-zone/*" $cwd
+    set -x CLAUDE_CONFIG_DIR $HOME/.claude-az
+  end
+  command claude $argv
+end
+alias claude-az="CLAUDE_CONFIG_DIR=$HOME/.claude-az command claude"
+function claude-project-history
+  for f in (ls -tr *.jsonl)
+    jq -rs \
+      --arg id (basename $f .jsonl) \
+      --arg d (date -r $f '+%Y-%m-%d %H:%M') \
+      '(map(.aiTitle // empty) | .[-1] // "(untitled)") as $t | "\($d)  \($id)  \($t)"' \
+      $f
+  end
+end
 
 # abbreviations
 # ollama
