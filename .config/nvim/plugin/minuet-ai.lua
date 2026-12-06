@@ -17,7 +17,7 @@ require('minuet').setup({
       name = 'Ollama',
       end_point = 'http://localhost:11434/v1/completions',
       -- TODO: test 14b
-      model = 'qwen2.5-coder:7b',
+      -- model = 'qwen2.5-coder:7b',
       optional = {
         max_tokens = 128,
         top_p = 0.9,
