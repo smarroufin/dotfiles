@@ -9,6 +9,7 @@ set -gx XDG_CONFIG_HOME $HOME/.config
 
 # path
 set -x BREW_HOME /opt/homebrew
+set -x HOMEBREW_BUNDLE_FILE_GLOBAL $HOME/Code/smarroufin/dotfiles/.Brewfile
 fish_add_path $BREW_HOME/bin
 # plannotator
 fish_add_path $HOME/.local/bin
