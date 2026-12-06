@@ -1,0 +1,121 @@
+{
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.npmrc)",
+      "Read(~/.sentryclirc)",
+      "Read(~/.local/share/opencode/auth.json)",
+      "Read(~/.docker/config.json)",
+      "Read(~/.config/gh/hosts.yml)",
+      "Read(~/Library/Keychains/**)",
+      "Read(**/id_rsa*)",
+      "Read(**/*.pem)",
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(!.env.example)",
+      "Read(~/.zsh_history)",
+      "Read(~/.local/share/fish/fish_history)"
+    ],
+    "ask": [
+      "mcp__zen",
+      "Bash(git push)",
+      "Bash(git push *)",
+      "Bash(git rebase *)",
+      "Bash(git reset *)",
+      "Bash(git branch -D *)",
+      "Bash(git stash drop *)",
+      "Bash(git tag *)",
+      "Bash(gh pr create*)",
+      "Bash(gh pr edit*)",
+      "Bash(gh pr merge*)",
+      "Bash(gh pr close*)",
+      "Bash(gh pr reopen*)",
+      "Bash(gh pr review*)",
+      "Bash(gh pr comment*)",
+      "Bash(gh issue create*)",
+      "Bash(gh issue edit*)",
+      "Bash(gh issue close*)",
+      "Bash(gh issue reopen*)",
+      "Bash(gh issue comment*)",
+      "Bash(gh issue delete*)",
+      "Bash(gh run cancel*)",
+      "Bash(gh run rerun*)",
+      "Bash(gh run delete*)",
+      "Bash(gh repo *)",
+      "Bash(gh release *)",
+      "Bash(gh label *)",
+      "Bash(gh workflow *)",
+      "Bash(gh gist *)",
+      "Bash(gh api * -X POST*)",
+      "Bash(gh api * -X PUT*)",
+      "Bash(gh api * -X PATCH*)",
+      "Bash(gh api * -X DELETE*)",
+      "Bash(gh api * --method POST*)",
+      "Bash(gh api * --method PUT*)",
+      "Bash(gh api * --method PATCH*)",
+      "Bash(gh api * --method DELETE*)"
+    ],
+    "defaultMode": "default"
+  },
+  "model": "opus",
+  "skillOverrides": {
+    "morning": "off",
+    "anthropic-skills:morning": "off"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "^(startup|resume|clear|compact|fork)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/herdr-agent-state.sh session",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "jq -rf ~/.claude/statusline.jq"
+  },
+  "enabledPlugins": {
+    "plannotator@plannotator": true
+  },
+  "extraKnownMarketplaces": {
+    "plannotator": {
+      "source": {
+        "source": "github",
+        "repo": "backnotprop/plannotator"
+      }
+    },
+    "claude-code-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-code"
+      }
+    }
+  },
+  "effortLevel": "medium",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-haiku-5-5": {
+      "effortLevel": "medium"
+    }
+  },
+  "promptSuggestionEnabled": false,
+  "theme": "auto",
+  "editorMode": "normal",
+  "autoCompactEnabled": true,
+  "useAutoModeDuringPlan": true
+}
