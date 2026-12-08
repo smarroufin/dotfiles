@@ -11,7 +11,6 @@ set -gx XDG_CONFIG_HOME $HOME/.config
 set -x BREW_HOME /opt/homebrew
 set -x HOMEBREW_BUNDLE_FILE_GLOBAL $HOME/Code/smarroufin/dotfiles/.Brewfile
 fish_add_path $BREW_HOME/bin
-# plannotator
 fish_add_path $HOME/.local/bin
 set -Ux MISE_FISH_AUTO_ACTIVATE 0
 mise activate fish | source

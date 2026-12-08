@@ -1,7 +1,6 @@
 tap "abue-ammar/tinycast"
 tap "anomalyco/tap"
 tap "deskflow/tap"
-tap "plannotator/tap"
 brew "bat"
 brew "btop"
 brew "cmake"

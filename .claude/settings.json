@@ -84,16 +84,8 @@
     "type": "command",
     "command": "jq -rf ~/.claude/statusline.jq"
   },
-  "enabledPlugins": {
-    "plannotator@plannotator": true
-  },
+  "enabledPlugins": {},
   "extraKnownMarketplaces": {
-    "plannotator": {
-      "source": {
-        "source": "github",
-        "repo": "backnotprop/plannotator"
-      }
-    },
     "claude-code-plugins": {
       "source": {
         "source": "github",
