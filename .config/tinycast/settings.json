@@ -67,7 +67,13 @@
   },
   "commands": {
     "builtInEnabled": true,
-    "builtIn": {},
+    "builtIn": {
+      "support": {
+        "shortcut": null,
+        "alias": null,
+        "showInLauncher": false
+      }
+    },
     "enabled": false,
     "showInLauncher": true
   },
