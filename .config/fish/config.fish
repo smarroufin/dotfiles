@@ -64,10 +64,10 @@ alias brew-casks="brew list --casks -1"
 alias cloc="echo \"Use 'scc' instead.\"; command cloc"
 alias man="echo \"Remember you have 'tldr'?\"; command man"
 # scripts
-alias gho="bun ~/.scripts/gh.ts index"
-alias ghi="bun ~/.scripts/gh.ts issues"
-alias ghp="bun ~/.scripts/gh.ts pulls"
-alias ghr="bun ~/.scripts/gh.ts releases"
+alias gho="bun ~/Tools/gh/gh.ts index"
+alias ghi="bun ~/Tools/gh/gh.ts issues"
+alias ghp="bun ~/Tools/gh/gh.ts pulls"
+alias ghr="bun ~/Tools/gh/gh.ts releases"
 # tmux
 function tmux
     if test (count $argv) -gt 0
